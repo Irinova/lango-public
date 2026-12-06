@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[5201],{25201:(e,n,l)=>{l.r(n);var t,i,r=l(9935),s=l(75025);let N=(null==(t=s.env.NEXT_PUBLIC_SENTRY_DSN)?void 0:t.trim())||(null==(i=s.env.SENTRY_DSN)?void 0:i.trim());r.TsN({dsn:N||void 0,enabled:!!N,environment:"production",tracesSampleRate:0})}}]);
