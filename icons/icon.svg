@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#946eff"/>
+  <!-- book-open path scaled from 30x27 viewBox into padded square (~62% glyph) -->
+  <g transform="translate(256,256) scale(11.2) translate(-15,-13.5)">
+    <path d="M14.8333 6.83333C14.8333 5.41885 14.2714 4.06229 13.2712 3.0621C12.271 2.0619 10.9145 1.5 9.5 1.5H1.5V21.5H10.8333C11.8942 21.5 12.9116 21.9214 13.6618 22.6716C14.4119 23.4217 14.8333 24.4391 14.8333 25.5M14.8333 6.83333V25.5M14.8333 6.83333C14.8333 5.41885 15.3952 4.06229 16.3954 3.0621C17.3956 2.0619 18.7522 1.5 20.1667 1.5H28.1667V21.5H18.8333C17.7725 21.5 16.7551 21.9214 16.0049 22.6716C15.2548 23.4217 14.8333 24.4391 14.8333 25.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

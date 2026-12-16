@@ -1,0 +1,33 @@
+# Public marketing site: https://lango.website
+User-agent: *
+Allow: /
+Allow: /en/
+Allow: /ru/
+Allow: /en/learn/
+Allow: /ru/learn/
+Allow: /en/courses/
+Allow: /ru/courses/
+
+# App / auth shell (present in static export, not for search)
+Disallow: /home
+Disallow: /login
+Disallow: /register
+Disallow: /settings
+Disallow: /profile
+Disallow: /catalog
+Disallow: /shop
+Disallow: /reward
+Disallow: /congrats
+Disallow: /create-lesson
+Disallow: /my-lessons
+Disallow: /lessons
+Disallow: /course
+Disallow: /offline
+
+# Interactive lesson player — thin client shells, not landing pages
+Disallow: /en/lesson/
+Disallow: /ru/lesson/
+Disallow: /en/congrats/
+Disallow: /ru/congrats/
+
+Sitemap: https://lango.website/sitemap.xml
